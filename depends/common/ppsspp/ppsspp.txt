@@ -1,1 +1,1 @@
-ppsspp https://github.com/hrydgard/ppsspp/archive/9416bbcab0d7a3a9ce3674f250c2b31f72b4ebfa.tar.gz
+ppsspp https://github.com/hrydgard/ppsspp/archive/23b1818eb64b96c93fc5f6f22cdc457fa029dc39.tar.gz
